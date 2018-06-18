@@ -4,8 +4,6 @@ Hey! So, you've just downloaded Carbyne. That's great, but that's not very helpf
 
 This tutorial's going to get you started with using Carbyne as an object database.
 
----
-
 ## Choosing a Store
 
 Alright! First of all, you'll want to figure out whether you want an in-memory database or a directory database. An in-memory database is stored in-memory using regular JavaScript objects, while a directory database occupies a directory and stores objects in files, keeping them out of memory. We decided storing everything in *one* file would be a waste of memory. Directory stores use [`msgpack-lite`](https://github.com/kawanet/msgpack-lite) to save space.
