@@ -1,5 +1,3 @@
-# Getting Started with Carbyne
-
 Hey! So, let's say you've just downloaded Carbyne. That's great, but that's not very helpful if you don't know how to use it and all you have are some auto-generated docs!
 
 This tutorial's going to get you started with using Carbyne as an object database.
