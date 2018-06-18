@@ -2,6 +2,7 @@
 - [[Home]]
 ###### Guides
 - [[Getting Started with Carbyne]]
+- [[How to use Blobs]]
 
 ---
 
