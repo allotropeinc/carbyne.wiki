@@ -60,11 +60,11 @@ const db = new Carbyne ( store )
 /* ... */
 ```
 
-It's as simple as that! If you don't specify a `store` argument, Carbyne will automatically set up a [`CarbyneMemoryStore`](https://allotropelabs.github.io/carbyne/classes/_lib_stores_memory_.carbynememorystore.md) for you. Anybody can specify a store - it's easy. You just have to implement [`ICarbyneStore`](https://allotropelabs.github.io/carbyne/interfaces/_lib_types_.icarbynestore.md) and you'll be good to go.
+It's as simple as that! If you don't specify a `store` argument, Carbyne will automatically set up a [`CarbyneMemoryStore`](https://allotropelabs.github.io/carbyne/classes/carbyne.html) for you. Anybody can specify a store - it's easy. You just have to implement [`ICarbyneStore`](https://allotropelabs.github.io/carbyne/interfaces/icarbynestore.html) and you'll be good to go.
 
 ## Using your Carbyne database
 
-We have a database now, but how do we use it? Well, we have all the methods defined in [`Carbyne`](https://allotropelabs.github.io/carbyne/classes/_lib_index_.carbyne.md). Please note that all of these are asynchronous and will return Promises - `async` functions are recommended.
+We have a database now, but how do we use it? Well, we have all the methods defined in [`Carbyne`](https://allotropelabs.github.io/carbyne/classes/carbyne.html). Please note that all of these are asynchronous and will return Promises - `async` functions are recommended.
 
 For example, to set and retrieve a boolean value:
 
@@ -91,7 +91,7 @@ const bool = await db.toObject (
 /* ... */
 ```
 
-"Woah," you may be wondering, "what's with the `toObject`?" Well, I'm glad you asked. `toObject` converts a [Carbyne value](https://allotropelabs.github.io/carbyne/modules/_lib_types_.md#tcarbynevalue) to a JavaScript one. You'll need it when you want entire objects, as getKey will only return something like `{ type : 'reference', data : '6d7d4431-129d-41c6-b225-6cd56721d7a2' }`. Be aware though that, for example, converting `root` (the top-most object of any database) to an object can be very expensive based on the size of your database. It's recommended to use the [`getKey`](https://allotropelabs.github.io/carbyne/classes/_lib_index_.carbyne.md#getkey) and [`setKey`](https://allotropelabs.github.io/carbyne/classes/_lib_index_.carbyne.md#setkey) methods when possible. You can pass IDs, Carbyne values, or even `toObject` objects to the `obj` parameter.
+"Woah," you may be wondering, "what's with the `toObject`?" Well, I'm glad you asked. `toObject` converts a [Carbyne value](https://allotropelabs.github.io/carbyne/README.html#tcarbynevalue) to a JavaScript one. You'll need it when you want entire objects, as getKey will only return something like `{ type : 'reference', data : '6d7d4431-129d-41c6-b225-6cd56721d7a2' }`. Be aware though that, for example, converting `root` (the top-most object of any database) to an object can be very expensive based on the size of your database. It's recommended to use the [`getKey`](https://allotropelabs.github.io/carbyne/classes/carbyne.html#getkey) and [`setKey`](https://allotropelabs.github.io/carbyne/classes/carbyne.html#setkey) methods when possible. You can pass IDs, Carbyne values, or even `toObject` objects to the `obj` parameter.
 
 # But wait, don't go yet!
 
