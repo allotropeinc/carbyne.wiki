@@ -86,7 +86,7 @@ const bool = await db.toObject (
 		'root',
 		'bool'
 	)
-) /* true */
+) // true
 
 /* ... */
 ```
