@@ -1,6 +1,6 @@
 Let's say you have a Carbyne database set up, and you have a Buffer you'd like to store, like a file upload or encrypted data. Well, Carbyne makes this easy, just use a [`CarbyneBlob`](https://allotropelabs.github.io/carbyne/classes/_lib_blob_.carbyneblob.html):
 
-```
+```typescript
 // TypeScript
 
 /* ... */
@@ -15,7 +15,7 @@ await db.setKey (
 	blob
 )
 ```
-```
+```javascript
 // JavaScript
 
 /* ... */
@@ -33,7 +33,7 @@ await db.setKey (
 
 Now, you have a [`CarbyneBlob`](https://allotropelabs.github.io/carbyne/classes/_lib_blob_.carbyneblob.html) stored in your database. To retrieve the data, simply do:
 
-```
+```typescript
 // JavaScript and TypeScript
 
 /* ... */
@@ -52,7 +52,7 @@ const string = buffer.toString () // 'Hello, World!'
 
 To set the data:
 
-```
+```typescript
 // JavaScript and TypeScript
 
 /* ... */
