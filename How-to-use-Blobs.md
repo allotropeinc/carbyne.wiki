@@ -1,0 +1,69 @@
+Let's say you have a Carbyne database set up, but for whatever reason you need to store a blob, like a file upload or encrypted data. Well, Carbyne makes this easy:
+
+```
+// TypeScript
+
+/* ... */
+
+import { CarbyneBlob } from 'carbyne/blob'
+
+const blob = new CarbyneBlob ( Buffer.from ( 'Hello, World!' ) )
+
+await db.setKey (
+	'root',
+	'blob',
+	blob
+)
+```
+```
+// JavaScript
+
+/* ... */
+
+const { CarbyneBlob } = require ( 'carbyne/blob' )
+
+const blob = new CarbyneBlob ( Buffer.from ( 'Hello, World!' ) )
+
+await db.setKey (
+	'root',
+	'blob',
+	blob
+)
+```
+
+Now, you have a [`CarbyneBlob`](https://allotropelabs.github.io/carbyne/classes/_lib_blob_.carbyneblob.html) stored in your database. To retrieve the data, simply do:
+
+```
+// JavaScript and TypeScript
+
+/* ... */
+
+const buffer = await db.getData (
+	await db.getKey (
+		'root',
+		'blob'
+	)
+) // <Buffer 48 65 6c 6c 6f 2c 20 57 6f 72 6c 64 21>
+
+const string = buffer.toString () // 'Hello, World!'
+
+/* ... */
+```
+
+To set the data:
+
+```
+// JavaScript and TypeScript
+
+/* ... */
+
+await db.setData (
+	await db.getKey (
+		'root',
+		'blob'
+	),
+	Buffer.from ( 'Hello, World! 2' )
+)
+
+/* ... */
+```
