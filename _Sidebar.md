@@ -4,5 +4,4 @@
 - [[Getting Started with Carbyne]]
 
 ---
-
-[Help us expand the wiki!](https://github.com/allotropelabs/carbyne/wiki/_new)
+<sub><a href="https://github.com/allotropelabs/carbyne/wiki/_new">Help us expand the wiki!</a></sub>
