@@ -13,7 +13,7 @@ Let's say you want the directory store:
 
 /* ... */
 
-import { CarbyneDirectoryStore } from 'carbyne-db/stores/directory'
+import { CarbyneDirectoryStore } from 'carbyne-db'
 
 const store = new CarbyneDirectoryStore ( 'path/to/directory' )
 
@@ -24,7 +24,7 @@ const store = new CarbyneDirectoryStore ( 'path/to/directory' )
 
 /* ... */
 
-const { CarbyneDirectoryStore } = require ( 'carbyne-db/stores/directory' )
+const { CarbyneDirectoryStore } = require ( 'carbyne-db' )
 
 const store = new CarbyneDirectoryStore ( 'path/to/directory' )
 
@@ -42,7 +42,7 @@ Okay, cool, we have a store, but what about the database? Stores only have a low
 
 /* ... */
 
-import { Carbyne } from 'carbyne-db/stores/directory'
+import { Carbyne } from 'carbyne-db'
 
 const db = new Carbyne ( store )
 
