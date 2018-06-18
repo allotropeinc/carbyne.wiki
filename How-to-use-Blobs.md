@@ -1,4 +1,4 @@
-Let's say you have a Carbyne database set up, but for whatever reason you need to store a blob, like a file upload or encrypted data. Well, Carbyne makes this easy:
+Let's say you have a Carbyne database set up, and you have a Buffer you'd like to store, like a file upload or encrypted data. Well, Carbyne makes this easy, just use a [`CarbyneBlob`](https://allotropelabs.github.io/carbyne/classes/_lib_blob_.carbyneblob.html):
 
 ```
 // TypeScript
