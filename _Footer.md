@@ -1,1 +1,1 @@
-[[Home]] | [[Getting Started with Carbyne]]
+[[Home]] | [[Getting Started with Carbyne]] | [[How to use Blobs]]
