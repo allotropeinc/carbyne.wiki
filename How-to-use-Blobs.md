@@ -5,7 +5,7 @@ Let's say you have a Carbyne database set up, and you have a Buffer you'd like t
 
 /* ... */
 
-import { CarbyneBlob } from 'carbyne/blob'
+import { CarbyneBlob } from 'carbyne-db/blob'
 
 const blob = new CarbyneBlob ( Buffer.from ( 'Hello, World!' ) )
 
@@ -20,7 +20,7 @@ await db.setKey (
 
 /* ... */
 
-const { CarbyneBlob } = require ( 'carbyne/blob' )
+const { CarbyneBlob } = require ( 'carbyne-db/blob' )
 
 const blob = new CarbyneBlob ( Buffer.from ( 'Hello, World!' ) )
 
