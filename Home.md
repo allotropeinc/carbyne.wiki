@@ -1,1 +1,1 @@
-Welcome to the Carbyne wiki! Are you looking for the [[Getting Started guide|Getting Started with Carbyne]]?
+Welcome to the Carbyne wiki! Are you looking for [[Getting Started with Carbyne]]?
