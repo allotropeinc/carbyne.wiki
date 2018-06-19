@@ -60,7 +60,7 @@ const db = new Carbyne ( store )
 /* ... */
 ```
 
-It's as simple as that! If you don't specify a `store` argument, Carbyne will automatically set up a [`CarbyneMemoryStore`](https://allotropelabs.github.io/carbyne/classes/carbyne.html) for you. Anybody can specify a store - it's easy. You just have to implement [`ICarbyneStore`](https://allotropelabs.github.io/carbyne/interfaces/icarbynestore.html) and you'll be good to go.
+It's as simple as that! If you don't specify a `store` argument, Carbyne will automatically set up a [`CarbyneMemoryStore`](https://allotropelabs.github.io/carbyne/classes/carbynememorystore.html) for you. Anybody can specify a store - it's easy. You just have to implement [`ICarbyneStore`](https://allotropelabs.github.io/carbyne/interfaces/icarbynestore.html) and you'll be good to go.
 
 ## Using your Carbyne database
 
